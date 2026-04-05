@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeSkin — Aesthetic Clinic</title>
+  <meta
+    name="description"
+    content="Premium aesthetic clinic landing page concept built with HTML, CSS and JavaScript."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <span class="loader-line"></span>
+      <p>LUXESKIN EXPERIENCE</p>
+    </div>
+  </div>
+
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-mark"></span>
+        LuxeSkin
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Booking</a>
+      </nav>
+
+      <a href="#booking" class="btn btn-outline">Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Aesthetic Clinic Concept</p>
+          <h1>
+            Sculpted beauty.
+            <span>Clinical precision.</span>
+          </h1>
+          <p class="hero-text">
+            A premium digital experience for a modern skin and laser clinic —
+            designed to feel elegant, trusted, and conversion-focused.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book Appointment</a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>4.9/5</strong>
+              <span>patient satisfaction</span>
+            </div>
+            <div class="metric">
+              <strong>12+</strong>
+              <span>signature treatments</span>
+            </div>
+            <div class="metric">
+              <strong>2.4k</strong>
+              <span>appointments booked</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="visual-card main-card">
+            <div class="card-badge">Most Requested</div>
+            <div class="hero-image"></div>
+            <div class="hero-card-content">
+              <div>
+                <p class="mini-label">Signature Treatment</p>
+                <h3>Laser Skin Renewal</h3>
+              </div>
+              <span class="pill">45 min</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-top">
+            <p>Glow Index</p>
+            <strong>+84%</strong>
+            <span>visible texture improvement</span>
+          </div>
+
+          <div class="floating-card floating-card-bottom">
+            <p>Now Booking</p>
+            <strong>April Consultations</strong>
+            <span>limited premium slots</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-strip reveal">
+      <div class="container strip-inner">
+        <span>laser therapy</span>
+        <span>skin renewal</span>
+        <span>facial sculpting</span>
+        <span>clinic-grade care</span>
+        <span>advanced aesthetics</span>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2>Designed like a luxury brand. Structured like a real business.</h2>
+          <p>
+            The goal is not just beauty. It is trust, clarity, and a digital
+            presence that feels expensive before the first appointment is even booked.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Laser Hair Removal</h3>
+            <p>
+              Premium multi-session treatment flow with trust-driven copy,
+              realistic FAQs, and conversion-focused booking CTA.
+            </p>
+            <a href="#">Treatment details</a>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <span class="service-number">02</span>
+            <h3>Hydrafacial Therapy</h3>
+            <p>
+              Soft-luxury positioning with refined service presentation for clients
+              who expect visible results and premium care.
+            </p>
+            <a href="#">Treatment details</a>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <span class="service-number">03</span>
+            <h3>Skin Rejuvenation</h3>
+            <p>
+              Built to communicate expertise, safety, and high-end aesthetics
+              through layout, motion, and content hierarchy.
+            </p>
+            <a href="#">Treatment details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="container stats-grid">
+        <div class="stat-box reveal">
+          <strong class="counter" data-target="12">0</strong>
+          <span>signature treatments</span>
+        </div>
+        <div class="stat-box reveal delay-1">
+          <strong class="counter" data-target="98">0</strong>
+          <span>client retention rate</span>
+        </div>
+        <div class="stat-box reveal delay-2">
+          <strong class="counter" data-target="2400">0</strong>
+          <span>appointments completed</span>
+        </div>
+        <div class="stat-box reveal delay-3">
+          <strong class="counter" data-target="7">0</strong>
+          <span>years of clinic experience</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section results-section" id="results">
+      <div class="container results-grid">
+        <div class="results-copy reveal">
+          <p class="eyebrow">Visible Results</p>
+          <h2>Show proof, not promises.</h2>
+          <p>
+            A believable clinic site needs a results section that feels real.
+            This interactive before/after block adds movement, trust, and a premium feel.
+          </p>
+          <ul class="results-list">
+            <li>Conversion-friendly trust section</li>
+            <li>Interactive drag reveal effect</li>
+            <li>Perfect for clinic and beauty niches</li>
+          </ul>
+        </div>
+
+        <div class="before-after-card reveal delay-1">
+          <div class="before-after" id="beforeAfter">
+            <div
+  class="image before-img"
+  style="background-image: url('images/2.jpeg');"
+></div>
+
+<div
+  class="image after-img"
+  id="afterImg"
+  style="background-image: url('images/1.jpeg');"
+></div>
+
+            <div class="ba-overlay">
+              <span class="tag left">Before</span>
+              <span class="tag right">After</span>
+            </div>
+
+            <div class="slider-line" id="sliderLine">
+              <div class="slider-handle"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section">
+      <div class="container experience-grid">
+        <div class="experience-card reveal">
+          <p class="eyebrow">Why this works</p>
+          <h2>A clinic website should feel premium and medically trustworthy at the same time.</h2>
+        </div>
+
+        <div class="experience-points">
+          <div class="point reveal delay-1">
+            <h3>Luxury positioning</h3>
+            <p>Dark polished visuals, elegant typography, and premium spacing.</p>
+          </div>
+          <div class="point reveal delay-2">
+            <h3>Trust architecture</h3>
+            <p>Results, reviews, treatment clarity, and clear consultation CTA.</p>
+          </div>
+          <div class="point reveal delay-3">
+            <h3>Client-ready presentation</h3>
+            <p>Looks like a paid build, not a school exercise or random demo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Social proof that looks elevated.</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <p>
+              “The entire experience felt luxurious from the first click. Clean,
+              calming, and incredibly professional.”
+            </p>
+            <div class="review-author">
+              <strong>Amna K.</strong>
+              <span>Laser client</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal delay-1">
+            <p>
+              “Exactly the kind of clinic website that makes you trust the brand
+              before even arriving in person.”
+            </p>
+            <div class="review-author">
+              <strong>Lejla S.</strong>
+              <span>Hydrafacial client</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal delay-2">
+            <p>
+              “Elegant but not cold. Premium but still clear. It feels like a real high-end business.”
+            </p>
+            <div class="review-author">
+              <strong>Mina T.</strong>
+              <span>Skin renewal client</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <p class="eyebrow">Booking</p>
+          <h2>Let the website close the appointment.</h2>
+          <p>
+            This section is styled like a real conversion block. On a real client project,
+            this could connect to email, Calendly, WhatsApp, or a booking backend.
+          </p>
+        </div>
+
+        <form class="booking-form reveal delay-1">
+          <div class="form-row">
+            <input type="text" placeholder="Full name" />
+            <input type="email" placeholder="Email address" />
+          </div>
+
+          <div class="form-row">
+            <input type="text" placeholder="Preferred treatment" />
+            <input type="text" placeholder="Preferred date" />
+          </div>
+
+          <textarea placeholder="Tell us briefly what you're looking for"></textarea>
+
+          <button type="button" class="btn btn-primary btn-full">
+            Request Consultation
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>LuxeSkin</h3>
+        <p>Premium clinic landing page concept by Majda.</p>
+      </div>
+      <span>Built with HTML, CSS & JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
